@@ -1,0 +1,33 @@
+
+
+.product-container {
+    width: 80%;
+    height: 400px;
+    display: flex;
+    
+    flex-wrap: wrap;
+    
+    margin-top: 70px;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+    margin-left: 10%;
+}
+.boxer {
+    height: 350px;
+    width: 360px;
+    box-shadow: 2px 3px 8px;
+}
+.imgbg22 {
+    
+    
+    width: 100%;
+
+}
+.Forsale{
+    font-size: 20px;
+    color: red;
+    margin-left: 40%;
+    margin-top: 25px;
+    font-style: italic;
+}
